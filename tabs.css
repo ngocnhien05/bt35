@@ -1,0 +1,41 @@
+/* Thanh tab chuyển giữa các bài - dùng chung cho cả 3 trang */
+.tab-bar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 8px 12px;
+  background: #0f172a;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.tab-bar a {
+  padding: 8px 16px;
+  border-radius: 8px;
+  color: #cbd5e1;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: bold;
+  transition: background 0.2s, color 0.2s;
+}
+
+.tab-bar a:hover {
+  background: #1e293b;
+  color: #fff;
+}
+
+/* Tab của trang đang xem */
+.tab-bar a.active {
+  background: #2563eb;
+  color: #fff;
+}
+
+@media (max-width: 480px) {
+  .tab-bar a {
+    padding: 7px 10px;
+    font-size: 0.8rem;
+  }
+}
